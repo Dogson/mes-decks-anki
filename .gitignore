@@ -1,0 +1,10 @@
+# Secrets locaux
+.env
+**/.env
+
+# Caches et sorties de build
+__pycache__/
+*.py[cod]
+.venv/
+build/
+**/build/

@@ -1,0 +1,1361 @@
+{
+  "schemaVersion": 1,
+  "deckName": "Artistes japonais — Kanji",
+  "artists": [
+    {
+      "id": "anri",
+      "lidarrIds": [
+        50
+      ],
+      "lidarrNames": [
+        "Anri"
+      ],
+      "name": "杏里",
+      "furigana": "杏里[あんり]",
+      "albums": [
+        {
+          "title": "哀しみの孔雀",
+          "year": 1981,
+          "cover": "assets/covers/anri/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d1/41/56/d1415696-3d4a-ec9a-b5ab-27c8f0b1e937/FLCF-5035.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Heaven Beach",
+          "year": 1982,
+          "cover": "assets/covers/anri/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/0f/e5/75/0fe575e6-5e01-968d-8e54-30b8400e17ed/FLCF-5036.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "TIMELY!!",
+          "year": 1983,
+          "cover": "assets/covers/anri/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/26/5d/72265d48-d844-8217-1944-288436a50820/mzi.jgyybcqg.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "COOOL",
+          "year": 1984,
+          "cover": "assets/covers/anri/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/42/ef/e9/mzi.bscqjcvg.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "atlas-sound-team",
+      "lidarrIds": [
+        142
+      ],
+      "lidarrNames": [
+        "アトラスサウンドチーム"
+      ],
+      "name": "アトラスサウンドチーム",
+      "furigana": "アトラスサウンドチーム",
+      "note": "Crédité comme équipe sur les bandes originales récentes d'ATLUS.",
+      "albums": [
+        {
+          "title": "『ペルソナ5 ザ・ロイヤル』オリジナル・サウンドトラック",
+          "year": 2022,
+          "cover": "assets/covers/atlas-sound-team/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/01/94/b5/0194b5f1-9f0f-da5c-739f-b9159f437348/PA00095828_0_146358_jacket.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "ペルソナ3 リロード オリジナル・サウンドトラック",
+          "year": 2024,
+          "cover": "assets/covers/atlas-sound-team/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/49/78/b34978b0-7320-7e3e-f3ec-22c5e1c03fce/PA00136839_0_184480_jacket.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "ペルソナ4 ザ・ゴールデン オリジナル・サウンドトラック",
+          "year": 2012,
+          "cover": "assets/covers/atlas-sound-team/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a9/22/52/a9225213-486e-4820-89b8-0c02c1247b6e/049648_J.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "メタファー:リファンタジオ オリジナル・サウンドトラック",
+          "year": 2025,
+          "cover": "assets/covers/atlas-sound-team/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/9d/e8/7d9de8d2-58c6-f4be-6095-1a01a35cd3dc/PA00171503_0_211851_jacket.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "casiopea",
+      "lidarrIds": [
+        47,
+        171
+      ],
+      "lidarrNames": [
+        "Casiopea"
+      ],
+      "name": "カシオペア",
+      "furigana": "カシオペア",
+      "note": "Les deux entrées Lidarr (Deezer et MusicBrainz) sont fusionnées en une seule carte.",
+      "albums": [
+        {
+          "title": "CASIOPEA",
+          "year": 1979,
+          "cover": "assets/covers/casiopea/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/3b/f9/223bf969-6836-e8f1-b1a6-8d785be61a16/4582290414218.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "SUPER FLIGHT",
+          "year": 1979,
+          "cover": "assets/covers/casiopea/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/09/bb/d509bb0d-a828-be0c-2500-9a40e589bb50/4582290413952.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "4×4 (FOUR BY FOUR)",
+          "year": 1982,
+          "cover": "assets/covers/casiopea/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0a/fd/9f/0afd9fdd-a81d-ed40-3966-96aeaf22f50a/4582290414010.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "MINT JAMS",
+          "year": 1982,
+          "cover": "assets/covers/casiopea/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b2/54/db/b254dbdb-0661-034e-7f7a-04fa43231531/4582290414003.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "circus",
+      "lidarrIds": [
+        93
+      ],
+      "lidarrNames": [
+        "Circus"
+      ],
+      "name": "サーカス",
+      "furigana": "サーカス",
+      "albums": [
+        {
+          "title": "サーカス1",
+          "year": 1978,
+          "cover": "assets/covers/circus/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f1/4d/2a/f14d2a4c-8297-e68b-08cb-00701ec6a071/jacket_MHCL30034B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "ニュー・ホライズン",
+          "year": 1979,
+          "cover": "assets/covers/circus/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/a4/5f/5ba45ffd-c6c1-d783-edeb-97f93eacf377/jacket_MHCL30035B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "FOUR SEASONS TO LOVE",
+          "year": 1981,
+          "cover": "assets/covers/circus/3.jpg",
+          "source": "Cover Art Archive",
+          "sourceUrl": "https://coverartarchive.org/release-group/92041092-303d-45b6-9267-45fadeb5cb49/front"
+        },
+        {
+          "title": "WOMAN IN LOVE",
+          "year": 1988,
+          "cover": "assets/covers/circus/4.jpg",
+          "source": "Discogs",
+          "sourceUrl": "https://i.discogs.com/NLA4xOrttncwaKd41Snhpf_LDinnS5TLlMshtVgKogw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDg3/Nzk4LTE1OTIzNDkz/NDMtNjA4Ny5qcGVn.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "fujii-kaze",
+      "lidarrIds": [
+        17
+      ],
+      "lidarrNames": [
+        "Fujii Kaze"
+      ],
+      "name": "藤井風",
+      "furigana": "藤井[ふじい]風[かぜ]",
+      "note": "HELP EVER HURT COVER (2021) est son album de reprises au piano.",
+      "albums": [
+        {
+          "title": "HELP EVER HURT NEVER",
+          "year": 2020,
+          "cover": "assets/covers/fujii-kaze/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/4e/5b/964e5b6e-4766-63ba-7e50-9f8a5bd0569e/20UMGIM17280.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "LOVE ALL SERVE ALL",
+          "year": 2022,
+          "cover": "assets/covers/fujii-kaze/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/2e/2b/852e2b6c-93ec-806a-95b2-8f5eda2f775c/22UMGIM18886.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Prema",
+          "year": 2025,
+          "cover": "assets/covers/fujii-kaze/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/16/6a/66166a67-597d-5444-4983-9c7701ec6b54/25UMGIM80468.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "HELP EVER HURT COVER",
+          "year": 2021,
+          "cover": "assets/covers/fujii-kaze/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/81/ec/7b/81ec7b01-d6e9-00a6-1eb0-55385d55715a/21UMGIM28070.rgb.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "fukui-ryo",
+      "lidarrIds": [
+        169
+      ],
+      "lidarrNames": [
+        "福居良"
+      ],
+      "name": "福居良",
+      "furigana": "福居[ふくい]良[りょう]",
+      "albums": [
+        {
+          "title": "SCENERY",
+          "year": 1976,
+          "cover": "assets/covers/fukui-ryo/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/07/89/1307897d-b463-5a49-0af9-d8d895259c84/D000000002855.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Mellow Dream",
+          "year": 1977,
+          "cover": "assets/covers/fukui-ryo/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/46/de/0946de7e-3218-39e3-db75-e2817e1ba8fc/4941135450413.itmsp.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "My Favorite Tune",
+          "year": 1994,
+          "cover": "assets/covers/fukui-ryo/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b9/99/63/b9996347-0f31-6140-a373-c8c05e49926d/4526180556572.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "A Letter from Slowboat",
+          "year": 2016,
+          "cover": "assets/covers/fukui-ryo/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/07/c9/3c07c913-1b69-9cec-1b03-65adb18f331d/4526180556596.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hamada-kingo",
+      "lidarrIds": [
+        19
+      ],
+      "lidarrNames": [
+        "Kingo Hamada"
+      ],
+      "name": "浜田金吾",
+      "furigana": "浜田[はまだ]金吾[きんご]",
+      "albums": [
+        {
+          "title": "Manhattan in the Rain",
+          "year": 1980,
+          "cover": "assets/covers/hamada-kingo/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8f/9d/f6/8f9df654-b8d1-6bca-d2ec-6dcb8a1bbc88/jacket_MHC730034B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "GENTLE TRAVELIN'",
+          "year": 1981,
+          "cover": "assets/covers/hamada-kingo/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f6/91/9b/f6919b4d-c78e-cfcf-5177-fc2d67b2f16e/4582290411095.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "midnight cruisin'",
+          "year": 1982,
+          "cover": "assets/covers/hamada-kingo/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/f1/bb/b4f1bbc5-6a84-dc7f-9060-33c7f8c4ae83/190295116477.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Heart Cocktail",
+          "year": 1985,
+          "cover": "assets/covers/hamada-kingo/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7d/e4/71/7de47129-6efe-912d-d7d9-25e4fb3a858d/00094631337659.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hisaishi-joe",
+      "lidarrIds": [
+        128
+      ],
+      "lidarrNames": [
+        "久石譲"
+      ],
+      "name": "久石譲",
+      "furigana": "久石[ひさいし]譲[ゆずる]",
+      "albums": [
+        {
+          "title": "風の谷のナウシカ サウンドトラック〜はるかな地へ…",
+          "year": 1984,
+          "cover": "assets/covers/hisaishi-joe/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/d7/0b/12/d70b12ab-a9d9-0ea8-e51e-111a9fca6307/TKCA-72717.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "天空の城ラピュタ サウンドトラック〜飛行石の謎〜",
+          "year": 1986,
+          "cover": "assets/covers/hisaishi-joe/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/bb/43/f6/bb43f669-c7f4-42e5-83d7-4f2138061dcb/TKCA-72721.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "となりのトトロ サウンドトラック",
+          "year": 1988,
+          "cover": "assets/covers/hisaishi-joe/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/ab/14/07ab140b-ccbc-3c53-fd62-ed7d3bcb9124/TKCA-72725.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "千と千尋の神隠し サウンドトラック",
+          "year": 2001,
+          "cover": "assets/covers/hisaishi-joe/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/82/7d/34/827d34f1-f358-78e0-e62c-eeb8f1dbe14f/TKCA-72165.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hosono-haruomi-ymg",
+      "lidarrIds": [
+        109
+      ],
+      "lidarrNames": [
+        "細野晴臣＆イエロー・マジック・バンド"
+      ],
+      "name": "細野晴臣＆イエロー・マジック・バンド",
+      "furigana": "細野[ほその]晴臣[はるおみ]＆イエロー・マジック・バンド",
+      "note": "Un seul album sous ce crédit : collage adaptatif à une pochette.",
+      "albums": [
+        {
+          "title": "はらいそ",
+          "year": 1978,
+          "cover": "assets/covers/hosono-haruomi-ymg/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/21/69/4b21691f-cdc1-757d-784e-d9a9b132b1f5/4582290404059.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "kanno-yoko",
+      "lidarrIds": [
+        170
+      ],
+      "lidarrNames": [
+        "菅野よう子"
+      ],
+      "name": "菅野よう子",
+      "furigana": "菅野[かんの]よう子[こ]",
+      "albums": [
+        {
+          "title": "COWBOY BEBOP O.S.T.1",
+          "year": 1998,
+          "cover": "assets/covers/kanno-yoko/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/f5/7d/25/mzi.oiohfuij.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "マクロスF O.S.T.1 娘フロ。",
+          "year": 2008,
+          "cover": "assets/covers/kanno-yoko/2.jpg",
+          "source": "Cover Art Archive",
+          "sourceUrl": "https://coverartarchive.org/release-group/daa7d240-d94a-322c-9110-9bab450f4dde/front"
+        },
+        {
+          "title": "攻殻機動隊 STAND ALONE COMPLEX O.S.T.",
+          "year": 2003,
+          "cover": "assets/covers/kanno-yoko/3.jpg",
+          "source": "Cover Art Archive",
+          "sourceUrl": "https://coverartarchive.org/release-group/43a7c706-d3a0-37f8-b270-11a9a6ad9877/front"
+        },
+        {
+          "title": "MACROSS PLUS ORIGINAL SOUNDTRACK",
+          "year": 1994,
+          "cover": "assets/covers/kanno-yoko/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/78/dd/6f/mzi.rpmpkhpv.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "kikuchi-himiko",
+      "lidarrIds": [
+        172
+      ],
+      "lidarrNames": [
+        "菊池ひみこ"
+      ],
+      "name": "菊池ひみこ",
+      "furigana": "菊池[きくち]ひみこ",
+      "albums": [
+        {
+          "title": "FLYING BEAGLE",
+          "year": 1987,
+          "cover": "assets/covers/kikuchi-himiko/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/86/9f/f5869fd1-2b2a-15b5-44f1-28b8046d785a/4547366711370.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "DON'T BE STUPID",
+          "year": 1980,
+          "cover": "assets/covers/kikuchi-himiko/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/a8/f4/87a8f463-aaea-8c60-fc3a-041afa02261f/cover.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "All Right",
+          "year": 1982,
+          "cover": "assets/covers/kikuchi-himiko/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/b6/b2/b0b6b22b-f3ad-4d5e-ad5a-0aaf054261ee/cover.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "WOMAN",
+          "year": 1983,
+          "cover": "assets/covers/kikuchi-himiko/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/11/3c/dc113c07-f4ac-65a5-0485-e4aea12005d2/cover.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mamiya-takako",
+      "lidarrIds": [
+        100
+      ],
+      "lidarrNames": [
+        "間宮貴子"
+      ],
+      "name": "間宮貴子",
+      "furigana": "間宮[まみや]貴子[たかこ]",
+      "note": "Un seul album : collage adaptatif à une pochette.",
+      "albums": [
+        {
+          "title": "LOVE TRIP",
+          "year": 1982,
+          "cover": "assets/covers/mamiya-takako/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/3a/2b/e83a2b42-b8a7-b821-32e4-912a2ee9bfec/23UMGIM09953.rgb.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "matsushita-makoto",
+      "lidarrIds": [
+        125
+      ],
+      "lidarrNames": [
+        "松下誠"
+      ],
+      "name": "松下誠",
+      "furigana": "松下[まつした]誠[まこと]",
+      "albums": [
+        {
+          "title": "FIRST LIGHT",
+          "year": 1981,
+          "cover": "assets/covers/matsushita-makoto/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/c3/46/a8c34672-80ba-a73c-a489-753039570a60/190295491505.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "THE PRESSURES AND THE PLEASURES",
+          "year": 1982,
+          "cover": "assets/covers/matsushita-makoto/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/93/fb/fe93fb63-a783-26e6-b008-24a44d886d3b/190295491536.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "QUIET SKIES",
+          "year": 1983,
+          "cover": "assets/covers/matsushita-makoto/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9e/a4/c4/9ea4c491-5429-5f49-8e20-9f667e297dae/190295352486.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Visions",
+          "year": 2019,
+          "cover": "assets/covers/matsushita-makoto/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9b/50/70/9b5070be-dbbf-810e-7778-d0099c818ded/190295352431.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "matsutoya-yumi",
+      "lidarrIds": [
+        139
+      ],
+      "lidarrNames": [
+        "松任谷由実"
+      ],
+      "name": "松任谷由実",
+      "furigana": "松任谷[まつとうや]由実[ゆみ]",
+      "albums": [
+        {
+          "title": "PEARL PIERCE",
+          "year": 1982,
+          "cover": "assets/covers/matsutoya-yumi/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/6c/3b/c26c3b3f-a3b9-f50d-1dd6-eea5476f61ba/00602567988335.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "REINCARNATION",
+          "year": 1983,
+          "cover": "assets/covers/matsutoya-yumi/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/12/65/fd/1265fd8c-2dcb-9256-a71c-1e6d347c9508/00602567988342.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "昨晩お会いしましょう",
+          "year": 1981,
+          "cover": "assets/covers/matsutoya-yumi/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a9/80/74/a98074ec-f458-c14f-acde-02a4b237f39a/00602567988328.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "流線形'80",
+          "year": 1978,
+          "cover": "assets/covers/matsutoya-yumi/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cd/23/77/cd237702-c408-e5a3-e3c4-53b3bab766d8/00602567988267.rgb.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "meguro-shoji",
+      "lidarrIds": [
+        143
+      ],
+      "lidarrNames": [
+        "目黒将司"
+      ],
+      "name": "目黒将司",
+      "furigana": "目黒[めぐろ]将司[しょうじ]",
+      "albums": [
+        {
+          "title": "ペルソナ3 オリジナル・サウンドトラック",
+          "year": 2006,
+          "cover": "assets/covers/meguro-shoji/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1d/12/fa/1d12fa12-9c78-b46f-5e57-ad2ba930a6ae/049646_J.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "ペルソナ4 オリジナル・サウンドトラック",
+          "year": 2008,
+          "cover": "assets/covers/meguro-shoji/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/9b/04/c89b0454-d433-c042-5e78-5bdb51531c32/PA00048681_0_168730_jacket.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "ペルソナ5 オリジナル・サウンドトラック",
+          "year": 2017,
+          "cover": "assets/covers/meguro-shoji/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c2/0d/00/c20d0058-b916-df41-bfdb-d7a5534aa02e/LNCM-1175_PERSONA5-OST_h1_new.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Catherine Original Soundtrack",
+          "year": 2011,
+          "cover": "assets/covers/meguro-shoji/4.jpg",
+          "source": "Cover Art Archive",
+          "sourceUrl": "https://coverartarchive.org/release-group/917823c9-2146-415f-9303-75e75cd052d7/front"
+        }
+      ]
+    },
+    {
+      "id": "mioko-yamaguchi",
+      "lidarrIds": [
+        123
+      ],
+      "lidarrNames": [
+        "山口美央子"
+      ],
+      "name": "山口美央子",
+      "furigana": "山口[やまぐち]美央子[みおこ]",
+      "albums": [
+        {
+          "title": "夢飛行",
+          "year": 1980,
+          "cover": "assets/covers/mioko-yamaguchi/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/55/b9/40/55b9407e-66fd-e668-550e-597463aa6b84/jacket_MHXX03157B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "NIRVANA",
+          "year": 1981,
+          "cover": "assets/covers/mioko-yamaguchi/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dc/3b/ed/dc3bed11-fdbe-64c8-a3a1-8f470f388679/jacket_MHXX03131B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "月姫",
+          "year": 1983,
+          "cover": "assets/covers/mioko-yamaguchi/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/12/b4/d112b427-a032-25c3-8076-aece633b6432/jacket_MHXX03132B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "トキサカシマ",
+          "year": 2019,
+          "cover": "assets/covers/mioko-yamaguchi/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/f8/e7/84f8e700-27ff-a2a9-f01d-bd9e02152419/4580047191733.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sai-yoshiko",
+      "lidarrIds": [
+        115
+      ],
+      "lidarrNames": [
+        "佐井好子"
+      ],
+      "name": "佐井好子",
+      "furigana": "佐井[さい]好子[よしこ]",
+      "albums": [
+        {
+          "title": "密航",
+          "year": 1976,
+          "cover": "assets/covers/sai-yoshiko/1.jpg",
+          "source": "Cover Art Archive",
+          "sourceUrl": "https://coverartarchive.org/release-group/c08b7501-5d6e-4ee9-bbc4-5089919e04d5/front"
+        },
+        {
+          "title": "胎児の夢",
+          "year": 1977,
+          "cover": "assets/covers/sai-yoshiko/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/da/5c/63/mzi.cidawjqo.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "蝶のすむ部屋",
+          "year": 1978,
+          "cover": "assets/covers/sai-yoshiko/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/8b/8d/37/mzi.jxvskbxn.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "タクラマカン",
+          "year": 2008,
+          "cover": "assets/covers/sai-yoshiko/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/97/1c/98/mzi.exsonvkp.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sakanaction",
+      "lidarrIds": [
+        12
+      ],
+      "lidarrNames": [
+        "Sakanaction"
+      ],
+      "name": "サカナクション",
+      "furigana": "サカナクション",
+      "albums": [
+        {
+          "title": "シンシロ",
+          "year": 2009,
+          "cover": "assets/covers/sakanaction/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/26/e6/a1/26e6a1dd-b1b8-de6c-8ffd-365370318bd3/mzi.yhenlzhu.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "kikUUiki",
+          "year": 2010,
+          "cover": "assets/covers/sakanaction/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/1c/1c/651c1c82-d71f-2859-839b-eba81647b820/mzi.qiuhjhsu.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "sakanaction",
+          "year": 2013,
+          "cover": "assets/covers/sakanaction/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/60/9b/bb/609bbb5d-96eb-ae16-f08a-81a3223deb24/VICL-63999.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "834.194",
+          "year": 2019,
+          "cover": "assets/covers/sakanaction/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/ab/69/83ab69ab-265b-d5c5-cca3-3ad62d4e8be2/VICL-65194.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shibusashirazu",
+      "lidarrIds": [
+        149
+      ],
+      "lidarrNames": [
+        "渋さ知らズ"
+      ],
+      "name": "渋さ知らズ",
+      "furigana": "渋[しぶ]さ知[し]らズ",
+      "albums": [
+        {
+          "title": "渋旗",
+          "year": 2001,
+          "cover": "assets/covers/shibusashirazu/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/47/96/bd/4796bd9b-4fdd-3447-1924-d77dbf086a25/10893000.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "渋星",
+          "year": 2004,
+          "cover": "assets/covers/shibusashirazu/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/84/5f/4d845f37-5b68-907b-573a-03b785aeb745/10893100.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "渋全",
+          "year": 2006,
+          "cover": "assets/covers/shibusashirazu/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/eb/f7/dcebf7ee-39b0-cf93-f3d9-e17d339f93be/ANTCD-A0000002050.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "渋夜旅",
+          "year": 2010,
+          "cover": "assets/covers/shibusashirazu/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/6c/b9/836cb984-32b7-74e3-bcc2-a58e6c6a0a50/mzi.ktjnnrrj.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "suzuki-shigeru",
+      "lidarrIds": [
+        124
+      ],
+      "lidarrNames": [
+        "鈴木茂"
+      ],
+      "name": "鈴木茂",
+      "furigana": "鈴木[すずき]茂[しげる]",
+      "albums": [
+        {
+          "title": "BAND WAGON",
+          "year": 1975,
+          "cover": "assets/covers/suzuki-shigeru/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/5b/bd/f35bbdca-b6d8-1b40-ecbb-77764b7fa6bf/CRCP-20542.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "LAGOON",
+          "year": 1976,
+          "cover": "assets/covers/suzuki-shigeru/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1b/84/14/1b84141b-0bc9-e190-9f9a-86e57fc5f21f/CRCP-20543.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "TELESCOPE",
+          "year": 1978,
+          "cover": "assets/covers/suzuki-shigeru/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/96/fe/82/96fe8229-934f-fa80-2402-7a4db7556a8e/CRCP-20545.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "WHITE HEAT",
+          "year": 1979,
+          "cover": "assets/covers/suzuki-shigeru/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/29/bf/7f/29bf7fd1-c3ff-5bde-a837-776e21f5908a/VICJ-77032.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "suzuki-yoshitaka",
+      "lidarrIds": [
+        151
+      ],
+      "lidarrNames": [
+        "鈴木克崇"
+      ],
+      "name": "鈴木克崇",
+      "furigana": "鈴木[すずき]克崇[よしたか]",
+      "note": "Quatre bandes originales de jeux auxquelles il est crédité.",
+      "albums": [
+        {
+          "title": "FINAL FANTASY VII REMAKE Original Soundtrack",
+          "year": 2020,
+          "cover": "assets/covers/suzuki-yoshitaka/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5e/5c/125e5cde-5b44-e252-eb01-71ea41372512/dj.hcaxwvok.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "FINAL FANTASY XV Original Soundtrack",
+          "year": 2016,
+          "cover": "assets/covers/suzuki-yoshitaka/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/dd/07/f0dd07d6-bdce-a357-6007-d101d55f0790/3000px_ICON_HIGH.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "KINGSGLAIVE FINAL FANTASY XV Original Soundtrack",
+          "year": 2016,
+          "cover": "assets/covers/suzuki-yoshitaka/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/2f/fc/a92ffcba-2b24-3b1b-7cfc-5ebb33655164/book_H1.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "MONSTER HUNTER STORIES 2: WINGS OF RUIN Original Soundtrack",
+          "year": 2022,
+          "cover": "assets/covers/suzuki-yoshitaka/4.jpg",
+          "source": "Cover Art Archive",
+          "sourceUrl": "https://coverartarchive.org/release/15be6432-3fb5-4f9a-993e-13c21f7bd7b6/front"
+        }
+      ]
+    },
+    {
+      "id": "takanaka-masayoshi",
+      "lidarrIds": [
+        111
+      ],
+      "lidarrNames": [
+        "高中正義"
+      ],
+      "name": "高中正義",
+      "furigana": "高中[たかなか]正義[まさよし]",
+      "albums": [
+        {
+          "title": "SEYCHELLES",
+          "year": 1976,
+          "cover": "assets/covers/takanaka-masayoshi/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ef/38/80/ef388041-7f6a-1be3-95f3-00489d8a795b/00602498909355.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "TAKANAKA",
+          "year": 1977,
+          "cover": "assets/covers/takanaka-masayoshi/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/04/28/23/042823c6-6029-eca7-4307-8e43397d60e2/00602498909362.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "T-WAVE",
+          "year": 1980,
+          "cover": "assets/covers/takanaka-masayoshi/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c2/53/22/c2532202-cba4-d630-6261-1f56c151ef15/00602498910276.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "虹伝説 THE RAINBOW GOBLINS",
+          "year": 1981,
+          "cover": "assets/covers/takanaka-masayoshi/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a2/33/3b/a2333b15-c21e-7979-cfd0-5e42c2fa362d/00602498911693.rgb.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tohoku-shinkansen",
+      "lidarrIds": [
+        106
+      ],
+      "lidarrNames": [
+        "東北新幹線"
+      ],
+      "name": "東北新幹線",
+      "furigana": "東北[とうほく]新幹線[しんかんせん]",
+      "note": "Un seul album : collage adaptatif à une pochette.",
+      "albums": [
+        {
+          "title": "THRU TRAFFIC",
+          "year": 1982,
+          "cover": "assets/covers/tohoku-shinkansen/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/ed/c0/8eedc099-10e3-6997-509c-1cd4b0a0075a/THRU_TRAFFIC_JK.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "uyama-hiroto",
+      "lidarrIds": [
+        159
+      ],
+      "lidarrNames": [
+        "宇山寛人"
+      ],
+      "name": "宇山寛人",
+      "furigana": "宇山[うやま]寛人[ひろと]",
+      "albums": [
+        {
+          "title": "A Son of the Sun",
+          "year": 2008,
+          "cover": "assets/covers/uyama-hiroto/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/d6/69/de/d669de9f-5a64-6368-1ea9-0ed8840c1e5a/uyamahirotodata_2.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Freedom of the Son",
+          "year": 2014,
+          "cover": "assets/covers/uyama-hiroto/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/54/53/e05453d5-01bf-2663-7fb2-f37cde234093/4538182669105_cov.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Freeform Jazz",
+          "year": 2016,
+          "cover": "assets/covers/uyama-hiroto/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/5a/35/b55a35ab-0e35-cc8b-d525-4ce6631a0928/4538182668863_cov.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Breath of Love",
+          "year": 2024,
+          "cover": "assets/covers/uyama-hiroto/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/6a/a1/066aa10a-9c69-192d-9331-9562fd718f83/0198448659154_cover.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yorushika",
+      "lidarrIds": [
+        144
+      ],
+      "lidarrNames": [
+        "ヨルシカ"
+      ],
+      "name": "ヨルシカ",
+      "furigana": "ヨルシカ",
+      "albums": [
+        {
+          "title": "だから僕は音楽を辞めた",
+          "year": 2019,
+          "cover": "assets/covers/yorushika/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "エルマ",
+          "year": 2019,
+          "cover": "assets/covers/yorushika/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "盗作",
+          "year": 2020,
+          "cover": "assets/covers/yorushika/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "幻燈",
+          "year": 2023,
+          "cover": "assets/covers/yorushika/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/1200x1200bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yoshida-minako",
+      "lidarrIds": [
+        162
+      ],
+      "lidarrNames": [
+        "吉田美奈子"
+      ],
+      "name": "吉田美奈子",
+      "furigana": "吉田[よしだ]美奈子[みなこ]",
+      "albums": [
+        {
+          "title": "扉の冬",
+          "year": 1973,
+          "cover": "assets/covers/yoshida-minako/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/62/97/fe/6297fe72-ddc4-1795-7a25-5ae4bf2979cc/4988026210541.itmsp.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "TWILIGHT ZONE",
+          "year": 1977,
+          "cover": "assets/covers/yoshida-minako/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/c8/9d/48c89d17-7300-c8c3-69e3-176936cb6eba/jacket_MHXX01003B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "MONSTERS IN TOWN",
+          "year": 1981,
+          "cover": "assets/covers/yoshida-minako/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/24/6a/13246a23-def9-6aef-d7c0-6855f237c178/jacket_MHXX01008B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "LIGHT'N UP",
+          "year": 1982,
+          "cover": "assets/covers/yoshida-minako/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/9f/9b/d79f9b28-6c89-279f-6e9f-a23e265f43db/jacket_MHXX01009B00Z_550.jpg/1200x1200bb.jpg"
+        }
+      ]
+    }
+  ],
+  "excludedLidarrArtists": [
+    {
+      "lidarrId": 94,
+      "name": "Alba",
+      "foreignArtistId": "884a81ca-7a51-4f43-98af-1c4bc459bd33",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 119,
+      "name": "Alexander Brandon",
+      "foreignArtistId": "21848b19-5a20-4a58-b168-0b5f95524cdc",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 9,
+      "name": "ATLUS GAME MUSIC",
+      "foreignArtistId": "269661762@deezer",
+      "reason": "Nom officiel en romaji"
+    },
+    {
+      "lidarrId": 116,
+      "name": "AURORA",
+      "foreignArtistId": "484a4e90-6899-4e4b-a948-a2255d365340",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 166,
+      "name": "Aurora",
+      "foreignArtistId": "1e3f8997-d75e-4df0-b4b2-9fb2765c1f82",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 37,
+      "name": "Bad Bunny",
+      "foreignArtistId": "10583405@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 102,
+      "name": "Blick Bassy",
+      "foreignArtistId": "4aa2bed2-ad19-402f-8c5c-2c0e24e4d729",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 99,
+      "name": "Bon Iver",
+      "foreignArtistId": "437a0e49-c6ae-42f6-a6c1-84f25ed366bc",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 38,
+      "name": "Bonny Light Horseman",
+      "foreignArtistId": "69491012@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 121,
+      "name": "BROCKHAMPTON",
+      "foreignArtistId": "3ac96b4c-4f42-48c8-b793-84dbf54d7ac6",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 57,
+      "name": "Caroline Polachek",
+      "foreignArtistId": "4631793@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 25,
+      "name": "Christopher Larkin",
+      "foreignArtistId": "5434136@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 98,
+      "name": "DJ Koze",
+      "foreignArtistId": "dd4458c8-6728-4a44-980c-48107fa72bb8",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 113,
+      "name": "Frank Ocean",
+      "foreignArtistId": "e520459c-dff4-491d-a6e4-c97be35e0044",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 147,
+      "name": "Genesis Owusu",
+      "foreignArtistId": "632258cb-4ab5-4f2d-be29-bcc641a275eb",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 153,
+      "name": "GENTLE LOVE",
+      "foreignArtistId": "4aca4f45-11b0-4b2b-9e70-1c9feb5bcafc",
+      "reason": "Nom officiel en romaji"
+    },
+    {
+      "lidarrId": 158,
+      "name": "haruka nakamura",
+      "foreignArtistId": "ffcb192d-4dd8-4c92-b387-f1e711a8ffb8",
+      "reason": "Nom officiel en romaji"
+    },
+    {
+      "lidarrId": 164,
+      "name": "Héctor Lavoe",
+      "foreignArtistId": "2cf18512-c129-482b-aff1-7430a1a7850b",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 11,
+      "name": "James Blake",
+      "foreignArtistId": "812409@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 72,
+      "name": "Japanese Breakfast",
+      "foreignArtistId": "9541274@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 42,
+      "name": "Johnny Cash",
+      "foreignArtistId": "405@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 54,
+      "name": "Joji",
+      "foreignArtistId": "5078097@deezer",
+      "reason": "Nom officiel en romaji"
+    },
+    {
+      "lidarrId": 114,
+      "name": "José Reis Fontao",
+      "foreignArtistId": "37c80d75-b514-46eb-b6c4-2b5ed30447b1",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 103,
+      "name": "Justice",
+      "foreignArtistId": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 112,
+      "name": "Kali Uchis",
+      "foreignArtistId": "d0c7656d-8169-4f77-9dbe-b8f24e40105d",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 101,
+      "name": "Kendrick Lamar",
+      "foreignArtistId": "381086ea-f511-4aba-bdf9-71c753dc5077",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 152,
+      "name": "Kenneth C M Young",
+      "foreignArtistId": "b47702a7-dcc1-4225-9c2b-bbbbee827220",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 41,
+      "name": "Lana Del Rey",
+      "foreignArtistId": "1424821@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 137,
+      "name": "Lena Raine",
+      "foreignArtistId": "f1693075-b637-49f8-8d0e-8cee8bec77cb",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 138,
+      "name": "Lorien Testard",
+      "foreignArtistId": "1557e001-08ec-405d-a0cf-6d2625e90af5",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 167,
+      "name": "Lou Reed",
+      "foreignArtistId": "9d1ebcfe-4c15-4d18-95d3-d919898638a1",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 21,
+      "name": "MAC MILLER",
+      "foreignArtistId": "632926@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 145,
+      "name": "Marisa Anderson",
+      "foreignArtistId": "88ad4c96-34e9-4fab-9e36-62739ad42048",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 95,
+      "name": "McKinley Dixon",
+      "foreignArtistId": "ed864ccb-7212-46ad-a4f0-1cc53bbe12e9",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 117,
+      "name": "Mikel",
+      "foreignArtistId": "8ba91948-7798-4630-9e39-328a82e3ba5f",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 15,
+      "name": "Milo j",
+      "foreignArtistId": "155887202@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 81,
+      "name": "Miracle Musical",
+      "foreignArtistId": "110691352@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 13,
+      "name": "Nujabes",
+      "foreignArtistId": "1978@deezer",
+      "reason": "Nom officiel en romaji"
+    },
+    {
+      "lidarrId": 87,
+      "name": "Outkast",
+      "foreignArtistId": "9@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 136,
+      "name": "RandomBeats",
+      "foreignArtistId": "8a211bac-3d96-41ff-8825-8d1f2158c6cf",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 6,
+      "name": "Raye",
+      "foreignArtistId": "805948@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 22,
+      "name": "ROSALÍA",
+      "foreignArtistId": "554792@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 79,
+      "name": "Run The Jewels",
+      "foreignArtistId": "5312529@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 96,
+      "name": "Röyksopp",
+      "foreignArtistId": "1c70a3fc-fa3c-4be1-8b55-c3192db8a884",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 110,
+      "name": "Sofiane Pamart",
+      "foreignArtistId": "04896676-1b8f-4457-9fa6-458c346bc1ae",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 150,
+      "name": "Tee Lopes",
+      "foreignArtistId": "49ebf82b-96ab-42b9-bfd6-95f1528fe025",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 120,
+      "name": "The Roots",
+      "foreignArtistId": "80b3cf5e-18fe-4c59-98c7-e5bb87210710",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 154,
+      "name": "Trooper Salute",
+      "foreignArtistId": "b083288e-5d83-429f-a4d7-b73c95d82d02",
+      "reason": "Nom officiel en romaji"
+    },
+    {
+      "lidarrId": 140,
+      "name": "T‐SQUARE",
+      "foreignArtistId": "0480ca1e-6fe0-42e7-893b-8b876fa1f902",
+      "reason": "Nom officiel en romaji"
+    },
+    {
+      "lidarrId": 49,
+      "name": "Vampire Weekend",
+      "foreignArtistId": "75781@deezer",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 92,
+      "name": "Various Artists",
+      "foreignArtistId": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 163,
+      "name": "Willie Colón",
+      "foreignArtistId": "f1edfbed-9315-4550-859c-599cc3fdee57",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 141,
+      "name": "Xzibit",
+      "foreignArtistId": "9e839dc3-55f3-4492-ad0e-a1a2e84275e2",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 97,
+      "name": "Yamê",
+      "foreignArtistId": "9746cc74-449a-433a-90cd-d85a96bd799a",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 118,
+      "name": "Yebba",
+      "foreignArtistId": "0aeea1ef-8d96-4556-8c4a-84b88ae271bb",
+      "reason": "Artiste non japonais"
+    },
+    {
+      "lidarrId": 108,
+      "name": "Yellow Magic Orchestra",
+      "foreignArtistId": "ac5af671-1df0-4312-8b7b-e61992ecc883",
+      "reason": "Nom officiel en romaji"
+    },
+    {
+      "lidarrId": 59,
+      "name": "ZZCCMXTP",
+      "foreignArtistId": "164251807@deezer",
+      "reason": "Artiste non japonais"
+    }
+  ]
+}
