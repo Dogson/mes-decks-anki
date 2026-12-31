@@ -31,7 +31,7 @@ uv run build_deck.py
 
 La commande installe automatiquement ses dépendances si besoin, lit les identifiants Lidarr depuis les variables d'environnement (`LIDARR_URL` et `LIDARR_API_KEY`) ou à défaut depuis le fichier `.env` du dossier parent (modèle dans `.env.example`), récupère les artistes dans Lidarr, vérifie que chacun est classé dans `data/artists.json`, reconstruit les collages et écrit le paquet Anki dans `deck/`. `uv run build_deck.py --check` effectue les mêmes vérifications sans écrire de fichier.
 
-Si un nouvel artiste Lidarr n'est pas classé, la commande s'arrête en l'indiquant : compléter `artists` (pour créer une carte) ou `excludedLidarrArtists` (pour l'ignorer) dans `data/artists.json`, puis relancer la commande. Les pochettes sources sont dans `assets/covers/` (Apple Music, Cover Art Archive, Discogs) et peuvent être retéléchargées depuis leur `sourceUrl` si elles manquent.
+Si un nouvel artiste Lidarr n'est pas classé, la commande s'arrête en l'indiquant : compléter `artists` (pour créer une carte) ou `excludedLidarrArtists` (pour l'ignorer) dans `data/artists.json`, puis relancer la commande. En CI, le script `.github/scripts/sync_artists.py` classe automatiquement les nouveaux artistes via l'API OpenCode Console avant le build. Les pochettes sources sont dans `assets/covers/` (Apple Music, Cover Art Archive, Discogs) et peuvent être retéléchargées depuis leur `sourceUrl` si elles manquent.
 
 ## Fichiers
 
