@@ -8,3 +8,6 @@ __pycache__/
 .venv/
 build/
 **/build/
+
+# Decks générés (publiés en assets de release)
+*.apkg

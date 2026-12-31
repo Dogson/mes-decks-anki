@@ -1,0 +1,104 @@
+name: Rebuild des decks Anki
+
+on:
+  schedule:
+    # Tous les jours à 04:17 UTC. GitHub Actions peut décaler légèrement le départ.
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-decks
+  cancel-in-progress: false
+
+jobs:
+  rebuild-decks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v7
+
+      - name: Installer uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: "**/build_deck.py"
+          python-version: "3.12"
+
+      - name: Rejoindre le tailnet
+        uses: tailscale/github-action@v4
+        with:
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
+          tags: tag:ci
+          ping: 100.89.21.95
+
+      - name: Construire tous les decks
+        env:
+          LIDARR_API_KEY: ${{ secrets.LIDARR_API_KEY }}
+          LIDARR_URL: ${{ vars.LIDARR_URL }}
+        run: >-
+          uv run --no-project .github/scripts/deck_release.py build
+          --manifest "$RUNNER_TEMP/current-manifest.json"
+
+      - name: Chercher la dernière release
+        id: previous
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          previous_dir="$RUNNER_TEMP/previous"
+          mkdir -p "$previous_dir"
+          tags="$(gh release list \
+            --repo "$GITHUB_REPOSITORY" \
+            --limit 1000 \
+            --json tagName,isDraft,isPrerelease \
+            --jq '.[] | select(.isDraft == false and .isPrerelease == false) | .tagName')"
+          tag="$(printf '%s\n' "$tags" \
+            | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' \
+            | sort -V \
+            | tail -n 1 || true)"
+          if [ -n "$tag" ]; then
+            echo "tag=$tag" >> "$GITHUB_OUTPUT"
+            gh release download "$tag" \
+              --repo "$GITHUB_REPOSITORY" \
+              --pattern manifest.json \
+              --dir "$previous_dir"
+            echo "manifest=$previous_dir/manifest.json" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Calculer le plan de release
+        id: plan
+        run: |
+          uv run --no-project .github/scripts/deck_release.py plan \
+            --current "$RUNNER_TEMP/current-manifest.json" \
+            --previous "${{ steps.previous.outputs.manifest }}" \
+            --notes-file "$RUNNER_TEMP/release/notes.md" \
+            --manifest-out "$RUNNER_TEMP/release/manifest.json" \
+            --github-output "$GITHUB_OUTPUT"
+
+      - name: Publier la release
+        if: steps.plan.outputs.release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.plan.outputs.tag }}
+        run: |
+          set -euo pipefail
+          mapfile -d '' decks < <(find . -type f -path '*/deck/*.apkg' -print0 | sort -z)
+          if [ "${#decks[@]}" -eq 0 ]; then
+            echo "ERREUR : aucun paquet .apkg à publier." >&2
+            exit 1
+          fi
+          gh release create "$TAG" "${decks[@]}" "$RUNNER_TEMP/release/manifest.json" \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "Decks $TAG" \
+            --notes-file "$RUNNER_TEMP/release/notes.md" \
+            --draft
+          gh release edit "$TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --draft=false \
+            --latest

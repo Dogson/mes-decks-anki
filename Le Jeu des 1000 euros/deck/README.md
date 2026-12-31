@@ -2,7 +2,7 @@
 
 Deck Anki généré depuis la liste de questions-réponses du Jeu des 1000 euros : [questions-reponses.json](https://github.com/Dogson/1000-euros-transcript/blob/master/output/questions-reponses.json).
 
-Dernière génération : **8 771 cartes** (3 636 bleu, 2 416 blanc, 1 214 rouge, 920 banco, 585 super), à partir de 8 874 entrées dont 103 doublons exacts ignorés. Ces chiffres évoluent avec la source.
+Le nombre de cartes évolue avec la source ; chaque release publie un deck reconstruit à partir de la dernière version disponible (lors de la dernière vérification manuelle : 8 771 cartes, à partir de 8 874 entrées dont 103 doublons exacts ignorés).
 
 ## Contenu des cartes
 
@@ -15,7 +15,9 @@ Dernière génération : **8 771 cartes** (3 636 bleu, 2 416 blanc, 1 214 rouge,
 
 ## Importer ou mettre à jour
 
-Dans Anki : **Fichier → Importer** puis choisir `le-jeu-des-1000-euros.apkg` (ou glisser-déposer le fichier). Réimporter ce même fichier met à jour les notes existantes sans créer de doublons grâce aux identifiants stables dérivés du couple question/réponse. Une question retirée de la source n'est pas supprimée automatiquement de la collection Anki.
+Téléchargez `le-jeu-des-1000-euros.apkg` depuis la [dernière release](https://github.com/Dogson/mes-decks-anki/releases/latest). Dans Anki : **Fichier → Importer** puis choisir le fichier (ou le glisser-déposer). Réimporter ce même fichier met à jour les notes existantes sans créer de doublons grâce aux identifiants stables dérivés du couple question/réponse. Une question retirée de la source n'est pas supprimée automatiquement de la collection Anki.
+
+Le paquet n'est pas suivi dans Git : il est reconstruit automatiquement et publié en asset de release.
 
 ## Régénérer le deck
 
@@ -31,7 +33,7 @@ Un type de question inconnu (autre que Bleu, Blanche, Rouge, Banco ou Super Banc
 
 ## Fichiers
 
-- `le-jeu-des-1000-euros.apkg` : paquet Anki à importer.
 - `README.md` : cette notice.
+- `le-jeu-des-1000-euros.apkg` : paquet Anki généré localement dans ce dossier (ignoré par Git) et publié en asset de release.
 
 Le script `build_deck.py` se trouve dans le dossier parent.

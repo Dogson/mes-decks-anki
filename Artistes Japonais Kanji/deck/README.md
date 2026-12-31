@@ -17,7 +17,9 @@ Cas particuliers :
 
 ## Importer ou mettre à jour
 
-Dans Anki : **Fichier → Importer** puis choisir `artistes-japonais-kanji.apkg` (ou glisser-déposer le fichier). Réimporter ce même fichier met à jour les notes existantes sans créer de doublons grâce aux identifiants stables des notes. Une carte dont l'artiste est retiré de Lidarr n'est pas supprimée automatiquement de la collection Anki.
+Téléchargez `artistes-japonais-kanji.apkg` depuis la [dernière release](https://github.com/Dogson/mes-decks-anki/releases/latest). Dans Anki : **Fichier → Importer** puis choisir le fichier (ou le glisser-déposer). Réimporter ce même fichier met à jour les notes existantes sans créer de doublons grâce aux identifiants stables des notes. Une carte dont l'artiste est retiré de Lidarr n'est pas supprimée automatiquement de la collection Anki.
+
+Le paquet n'est pas suivi dans Git : il est reconstruit automatiquement et publié en asset de release.
 
 ## Régénérer le deck
 
@@ -27,13 +29,13 @@ Depuis le dossier parent `Artistes Japonais Kanji` :
 uv run build_deck.py
 ```
 
-La commande installe automatiquement ses dépendances si besoin, lit le fichier `.env` du dossier parent (`LIDAAR_URL` et `LIDAAR_API_KEY`, modèle dans `.env.example`), récupère les artistes dans Lidarr, vérifie que chacun est classé dans `data/artists.json`, reconstruit les collages et écrit le paquet Anki dans `deck/`. `uv run build_deck.py --check` effectue les mêmes vérifications sans écrire de fichier.
+La commande installe automatiquement ses dépendances si besoin, lit les identifiants Lidarr depuis les variables d'environnement (`LIDARR_URL` et `LIDARR_API_KEY`) ou à défaut depuis le fichier `.env` du dossier parent (modèle dans `.env.example`), récupère les artistes dans Lidarr, vérifie que chacun est classé dans `data/artists.json`, reconstruit les collages et écrit le paquet Anki dans `deck/`. `uv run build_deck.py --check` effectue les mêmes vérifications sans écrire de fichier.
 
 Si un nouvel artiste Lidarr n'est pas classé, la commande s'arrête en l'indiquant : compléter `artists` (pour créer une carte) ou `excludedLidarrArtists` (pour l'ignorer) dans `data/artists.json`, puis relancer la commande. Les pochettes sources sont dans `assets/covers/` (Apple Music, Cover Art Archive, Discogs) et peuvent être retéléchargées depuis leur `sourceUrl` si elles manquent.
 
 ## Fichiers
 
-- `artistes-japonais-kanji.apkg` : paquet Anki à importer.
 - `README.md` : cette notice.
+- `artistes-japonais-kanji.apkg` : paquet Anki généré localement dans ce dossier (ignoré par Git) et publié en asset de release.
 
 Le script `build_deck.py`, le manifeste `data/artists.json` et les pochettes `assets/covers/` se trouvent dans le dossier parent.

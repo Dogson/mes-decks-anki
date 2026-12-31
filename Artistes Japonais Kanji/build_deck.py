@@ -172,11 +172,24 @@ def read_env_file(path: Path) -> dict[str, str]:
 
 def load_config() -> tuple[str, str]:
     env = read_env_file(ENV_PATH)
-    base_url = env.get("LIDARR_URL") or env.get("LIDAAR_URL") or DEFAULT_LIDARR_URL
-    api_key = env.get("LIDARR_API_KEY") or env.get("LIDAAR_API_KEY")
+    # Les variables d'environnement (CI) priment sur le fichier .env local.
+    base_url = (
+        os.environ.get("LIDARR_URL")
+        or os.environ.get("LIDAAR_URL")
+        or env.get("LIDARR_URL")
+        or env.get("LIDAAR_URL")
+        or DEFAULT_LIDARR_URL
+    )
+    api_key = (
+        os.environ.get("LIDARR_API_KEY")
+        or os.environ.get("LIDAAR_API_KEY")
+        or env.get("LIDARR_API_KEY")
+        or env.get("LIDAAR_API_KEY")
+    )
     if not api_key:
         raise BuildError(
-            "Clé API Lidarr absente : renseignez LIDAAR_API_KEY (ou LIDARR_API_KEY) dans .env."
+            "Clé API Lidarr absente : renseignez LIDARR_API_KEY (ou LIDAAR_API_KEY) "
+            "dans .env ou dans les variables d'environnement."
         )
     base_url = base_url.strip().rstrip("/")
     if not re.match(r"^https?://", base_url):
