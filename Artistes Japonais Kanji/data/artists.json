@@ -1012,6 +1012,48 @@
           "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/9f/9b/d79f9b28-6c89-279f-6e9f-a23e265f43db/jacket_MHXX01009B00Z_550.jpg/1200x1200bb.jpg"
         }
       ]
+    },
+    {
+      "id": "takeuchi-mariya",
+      "lidarrIds": [
+        173
+      ],
+      "lidarrNames": [
+        "竹内まりや"
+      ],
+      "name": "竹内まりや",
+      "furigana": "竹内[たけうち]まりや",
+      "note": "Figure majeure de la city pop, compositrice et interprète.",
+      "albums": [
+        {
+          "title": "BEGINNING",
+          "year": 1978,
+          "cover": "assets/covers/takeuchi-mariya/1.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/ed/3a/d3ed3a62-e81d-df1a-a19e-6bbcd81b9b2c/jacket_BVCL00940B00Z_550.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "VARIETY",
+          "year": 1984,
+          "cover": "assets/covers/takeuchi-mariya/2.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/8c/a6/c98ca691-2006-6116-81f6-52ec22f5e25c/825646183807.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "REQUEST",
+          "year": 1987,
+          "cover": "assets/covers/takeuchi-mariya/3.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/9a/ae/579aae46-6581-5d38-e1d2-b7088a643973/190295706791.jpg/1200x1200bb.jpg"
+        },
+        {
+          "title": "Quiet Life",
+          "year": 1992,
+          "cover": "assets/covers/takeuchi-mariya/4.jpg",
+          "source": "Apple Music",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/39/0c/89390c39-3903-240d-fa23-b0da209cad65/5054197312267.jpg/1200x1200bb.jpg"
+        }
+      ]
     }
   ],
   "excludedLidarrArtists": [
