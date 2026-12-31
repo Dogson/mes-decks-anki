@@ -19,6 +19,7 @@ import sys
 import time
 import unicodedata
 import urllib.error
+import uuid
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -322,12 +323,44 @@ def load_opencode_config() -> tuple[str, str, str | None]:
     return api_key, model, provider
 
 
-def opencode_headers(api_key: str) -> dict[str, str]:
-    return {
+def opencode_headers(api_key: str, session_id: str | None = None) -> dict[str, str]:
+    headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
         "Accept": "application/json",
     }
+    if session_id:
+        headers["x-opencode-session"] = session_id
+    return headers
+
+
+def summarize_error_body(body: str) -> str:
+    text = body.strip()
+    if not text:
+        return ""
+    detail = ""
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        detail = text
+    else:
+        if isinstance(data, dict):
+            error = data.get("error")
+            if isinstance(error, dict):
+                detail = str(error.get("message") or error.get("detail") or error.get("type") or "")
+            elif isinstance(error, str):
+                detail = error
+            if not detail:
+                for key in ("message", "detail", "title"):
+                    value = data.get(key)
+                    if isinstance(value, str) and value.strip():
+                        detail = value
+                        break
+        elif isinstance(data, str):
+            detail = data
+        if not detail:
+            detail = text
+    return " ".join(detail.split())[:600]
 
 
 def opencode_failure(action: str, exc: HttpStatusError) -> SyncError:
@@ -337,11 +370,15 @@ def opencode_failure(action: str, exc: HttpStatusError) -> SyncError:
         hint = "solde ou budget OpenCode Console insuffisant"
     elif exc.status == 403:
         hint = "la clé n'a pas la permission Models › Request (ou l'accès au modèle)"
+    elif exc.status == 400:
+        hint = "requête refusée par l'API OpenCode"
     elif exc.status == 429:
         hint = "limite de débit OpenCode atteinte"
     else:
         hint = "erreur de l'API OpenCode"
-    return SyncError(f"API OpenCode ({action}) : HTTP {exc.status} — {hint}.")
+    detail = summarize_error_body(exc.body)
+    suffix = f" Détail : {detail}" if detail else ""
+    return SyncError(f"API OpenCode ({action}) : HTTP {exc.status} — {hint}.{suffix}")
 
 
 def resolve_model(
@@ -484,6 +521,7 @@ def call_model(
     api_key: str,
     system_prompt: str,
     user_prompt: str,
+    session_id: str,
 ) -> str:
     protocol = resolved["protocol"]
     if protocol == "chat-completions":
@@ -511,7 +549,7 @@ def call_model(
         data = http_json(
             "POST",
             resolved["url"],
-            headers=opencode_headers(api_key),
+            headers=opencode_headers(api_key, session_id),
             payload=payload,
             timeout=180,
             attempts=2,
@@ -833,6 +871,7 @@ def classify_artist(
 ) -> tuple[str, dict[str, Any]]:
     candidates_by_id = {item["collectionId"]: item for item in candidates}
     base_prompt = build_user_prompt(artist, candidates, web_results)
+    session_id = f"ses_{uuid.uuid4().hex}"
     last_error: ModelOutputError | None = None
     for attempt in range(1, 3):
         prompt = base_prompt
@@ -841,7 +880,7 @@ def classify_artist(
                 "\n\nTa réponse précédente était invalide : "
                 f"{last_error}\nRenvoie uniquement un JSON valide conforme aux règles."
             )
-        text = call_model(resolved_model, api_key, SYSTEM_PROMPT, prompt)
+        text = call_model(resolved_model, api_key, SYSTEM_PROMPT, prompt, session_id)
         try:
             decision = parse_model_json(text)
             return validate_decision(decision, artist, candidates_by_id, existing_ids)
